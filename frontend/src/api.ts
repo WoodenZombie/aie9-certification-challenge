@@ -1,6 +1,6 @@
 import type { AgentState, AccessRequest, PrerequisiteEdge, TopicNode } from "./types";
 
-const API_BASE_URL = "http://localhost:8000";
+const API_BASE_URL = (import.meta as any).env.VITE_BASE_URL || "http://localhost:8000";
 
 async function requestJson<T>(url: string, options?: RequestInit): Promise<T> {
   const response = await fetch(url, {
