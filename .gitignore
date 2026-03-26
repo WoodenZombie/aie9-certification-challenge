@@ -1,0 +1,11 @@
+.env
+.venv
+.pytest_cache/
+mml-book.pdf
+*/__pycache__/
+poetry.lock
+frontend/dist/
+frontend/node_modules/
+frontend/.env
+frontend/package-lock.json
+frontend/yarn.lock
